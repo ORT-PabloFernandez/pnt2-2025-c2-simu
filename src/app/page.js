@@ -1,4 +1,6 @@
 import Image from "next/image";
+import TopMovies from "./components/TopMovies";
+export const endpoint = "https://mflixbackend.azurewebsites.net/api/movies";
 
 export default function Home() {
   return (
@@ -20,6 +22,8 @@ export default function Home() {
         fontSize: '1.25rem',
         color: '#666' 
       }}>Programación en Nuevas Tecnologías 2</p>
+      <div><TopMovies /></div>
     </div>
   );
 }
+
